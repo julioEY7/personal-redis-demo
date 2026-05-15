@@ -1,0 +1,5 @@
+export const TICKET_EVENT_NOT_FOUND = 'Event not found'
+export const TICKET_INVALID_QUANTITY = 'Quantity must be available in stock'
+export const TICKET_RESERVATION_NOT_FOUND = 'Reservation not found'
+export const TICKET_RESERVATION_NOT_ACTIVE = 'Reservation is not active'
+export const TICKET_RESERVATION_EXPIRED = 'Reservation expired'
